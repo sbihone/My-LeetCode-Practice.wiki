@@ -44,3 +44,14 @@ Output:
 Explanation: 
 In 2015-01-02, the temperature was higher than the previous day (10 -> 25).
 In 2015-01-04, the temperature was higher than the previous day (20 -> 30).
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+My Solution in ORACLE:
+-------------------------
+
+SELECT W2.ID
+FROM Weather  W1 JOIN Weather  W2 
+ON W1.RECORDDATE=W2.RECORDDATE - 1
+WHERE W2.temperature>W1.temperature;
+
